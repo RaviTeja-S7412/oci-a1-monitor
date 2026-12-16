@@ -1,10 +1,10 @@
 {
   "status": "ready",
   "retry_token": null,
-  "launch_attempt_started_at": "2026-12-16T00:47:47.680113+00:00",
+  "launch_attempt_started_at": "2026-12-16T05:56:55.022846+00:00",
   "instance_name": "oci-a1-free-server",
   "last_error_code": "InternalError",
   "last_error_message": "Out of host capacity.",
   "last_error_status": 500,
-  "last_error_at": "2026-12-16T00:47:49.322767+00:00"
+  "last_error_at": "2026-12-16T05:56:56.573123+00:00"
 }
